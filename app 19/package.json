@@ -1,0 +1,9 @@
+{
+  "name": "borepulse",
+  "private": true,
+  "type": "module",
+  "description": "BorePulse web app. Static files plus one Vercel function (api/ask.js) for Ask BorePulse.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
